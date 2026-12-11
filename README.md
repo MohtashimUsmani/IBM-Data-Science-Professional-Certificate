@@ -59,7 +59,7 @@ IBM-Data-Science-Professional-Certificate/
   <tr>
     <td align="center" width="180">
       <a href="https://www.credly.com/badges/6229f69c-5672-43e8-8b44-f8c926a0af28/public_url">
-        <img src="assets/badges/data-science-orientation.png" width="140"/>
+        <img src="assets/badges/01-data-science-orientation.png" width="140"/>
       </a>
       <br/><b>Data Science<br/>Orientation</b>
     </td>
