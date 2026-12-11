@@ -15,13 +15,13 @@ _A structured, project-by-project record of the IBM Data Science Professional Ce
 
 ## 📌 About this Repository
 
-This repository showcases the **final labs and graded final projects** I've completed as part of the **IBM Data Science Professional Certificate**. Each course lives in its own numbered folder with a README, the final project notebook(s), and supporting assets.
+This repository showcases the **final labs and graded projects** I completed to earn the **IBM Data Science Professional Certificate**. Each hands-on course lives in its own numbered folder with dedicated documentation, Jupyter notebooks, scripts, and supporting assets.
 
-> This repo intentionally does **not** include IBM's course readings, guided lab templates, or intermediate practice exercises only the original work I produced to complete each course, so the content here reflects my own output rather than the paid course material itself.
+> **Repository Scope:** This repo intentionally excludes IBM's course readings, guided lab templates, and practice exercises—containing only the original work I produced for graded deliverables.
 
-> Only courses that include a hands-on final project or lab are represented with a folder here. Courses not listed are conceptual/theory-based and were assessed through a final quiz rather than a project, so there's no original project work to showcase for them.
+> **Course Coverage:** Courses `01`–`03` (conceptual foundations) and `12` (interview preparation) did not require a coding final project, so they do not have project folders. All 12 courses are tracked in the progress table below.
 
-> 🚧 **Status:** In progress — 6 of 12 courses completed. This repo is updated as new courses are finished.
+> ✅ **Program Status:** Completed — All 12 of 12 courses finished! ([Verify Certificate AAB9TEH9MDLB](https://www.google.com/search?q=https://coursera.org/verify/professional-cert/AAB9TEH9MDLB))
 
 ---
 
