@@ -64,22 +64,34 @@ IBM-Data-Science-Professional-Certificate/
       <br/><b>Data Science<br/>Orientation</b>
     </td>
     <td align="center" width="180">
-      <a href="https://www.credly.com/badges/7084ee89-755b-4e6a-a27e-27b94e3c140e/public_url">
-        <img src="assets/badges/data-science-methodology.png" width="140"/>
-      </a>
-      <br/><b>Data Science<br/>Methodology</b>
-    </td>
-    <td align="center" width="180">
       <a href="https://www.credly.com/badges/af81f0a6-ad1f-4723-ab1c-9c504de94784/public_url">
-        <img src="assets/badges/tools-for-data-science-v2.png" width="140"/>
+        <img src="assets/badges/02-tools-for-data-science-v2.png" width="140"/>
       </a>
       <br/><b>Tools for<br/>Data Science</b>
     </td>
     <td align="center" width="180">
-      <a href="https://www.credly.com/badges/97647414-45ab-4957-9fdd-f654cb239f80/public_url">
-        <img src="assets/badges/data-visualization-with-python.png" width="140"/>
+      <a href="https://www.credly.com/badges/7084ee89-755b-4e6a-a27e-27b94e3c140e/public_url">
+        <img src="assets/badges/03-data-science-methodology.png" width="140"/>
       </a>
-      <br/><b>Data Visualization<br/>with Python</b>
+      <br/><b>Data Science<br/>Methodology</b>
+    </td>
+    <td align="center" width="180">
+      <a href="https://www.credly.com/badges/f51e19ce-3f0c-4a48-a536-9d7b0c83b1eb/public_url">
+        <img src="assets/badges/04-python-for-data-science-and-ai.png" width="140"/>
+      </a>
+      <br/><b>Python For<br/>Data Science & AI</b>
+    </td>
+    <td align="center" width="180">
+      <a href="https://www.credly.com/badges/ef345789-a594-418d-9cea-e6de974151ad/public_url">
+        <img src="assets/badges/05-python-project-for-data-science.png" width="140"/>
+      </a>
+      <br/><b>Python Project For<br/>Data Science</b>
+    </td>
+    <td align="center" width="180">
+      <a href="">
+        <img src="assets/badges/06-databases-and-sql-for-data-science.png" width="140"/>
+      </a>
+      <br/><b>DataBase & SQL<br/>For Data Science</b>
     </td>
   </tr>
   <tr>
