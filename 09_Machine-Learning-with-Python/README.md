@@ -107,7 +107,7 @@ BS FinTech Student | Data Science & Machine Learning Learner
 
 * **GitHub:** [@MohtashimUsmani](https://github.com/MohtashimUsmani)
 
-* **LinkedIn:** Mohtashim Usmani
+* **LinkedIn:** [@Mohtashim Usmani](https://www.linkedin.com/in/mohtashim-usmani/)
 
 ## 🙏 Acknowledgments
 
