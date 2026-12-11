@@ -109,8 +109,6 @@ BS FinTech Student | Data Science & Machine Learning Learner
 
 * **LinkedIn:** [@Mohtashim Usmani](https://www.linkedin.com/in/mohtashim-usmani/)
 
-* **LinkedIn:** Mohtashim Usmani
-
 ## 🙏 Acknowledgments
 
 Originally developed as part of the IBM Machine Learning curriculum (authored by Jeff Grossman and Abhishek Gagneja).
