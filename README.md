@@ -51,9 +51,68 @@ IBM-Data-Science-Professional-Certificate/
 
 ## 🏅 Badges Earned
 
-My verified IBM Data Science Professional Certificate badge is available on Credly:
+<div align="center">
 
-[![View IBM Data Science Professional Certificate on Credly](https://img.shields.io/badge/Credly-View%20Verified%20Badge-FF6B00?style=for-the-badge&logo=credly&logoColor=white)](https://www.credly.com/badges/fde39414-6c3e-46db-a862-4a2fb9aafd14/public_url)
+*Click any badge to verify it on Credly*
+
+<table>
+  <tr>
+    <td align="center" width="180">
+      <a href="https://www.credly.com/badges/6229f69c-5672-43e8-8b44-f8c926a0af28/public_url">
+        <img src="assets/badges/data-science-orientation.png" width="140"/>
+      </a>
+      <br/><b>Data Science<br/>Orientation</b>
+    </td>
+    <td align="center" width="180">
+      <a href="https://www.credly.com/badges/7084ee89-755b-4e6a-a27e-27b94e3c140e/public_url">
+        <img src="assets/badges/data-science-methodology.png" width="140"/>
+      </a>
+      <br/><b>Data Science<br/>Methodology</b>
+    </td>
+    <td align="center" width="180">
+      <a href="https://www.credly.com/badges/af81f0a6-ad1f-4723-ab1c-9c504de94784/public_url">
+        <img src="assets/badges/tools-for-data-science-v2.png" width="140"/>
+      </a>
+      <br/><b>Tools for<br/>Data Science</b>
+    </td>
+    <td align="center" width="180">
+      <a href="https://www.credly.com/badges/97647414-45ab-4957-9fdd-f654cb239f80/public_url">
+        <img src="assets/badges/data-visualization-with-python.png" width="140"/>
+      </a>
+      <br/><b>Data Visualization<br/>with Python</b>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="180">
+      <a href="https://www.credly.com/badges/f51e19ce-3f0c-4a48-a536-9d7b0c83b1eb/public_url">
+        <img src="assets/badges/python-for-data-science-and-ai.png" width="140"/>
+      </a>
+      <br/><b>Python for Data<br/>Science & AI</b>
+    </td>
+    <td align="center" width="180">
+      <a href="https://www.credly.com/badges/ef345789-a594-418d-9cea-e6de974151ad/public_url">
+        <img src="assets/badges/python-project-for-data-science.png" width="140"/>
+      </a>
+      <br/><b>Python Project for<br/>Data Science</b>
+    </td>
+    <td align="center" width="180">
+      <a href="https://www.credly.com/badges/53c88324-167b-437a-9e45-56d3372f706b/public_url">
+        <img src="assets/badges/databases-and-sql-for-data-science.png" width="140"/>
+      </a>
+      <br/><b>Databases and SQL<br/>for Data Science</b>
+    </td>
+    <td align="center" width="180">
+      <a href="https://www.credly.com/users/mohtashim-usmani/badges">
+        <img src="https://img.shields.io/badge/%2B%20more-coming%20soon-1c1c1c?style=for-the-badge&logo=credly&logoColor=orange&labelColor=000000" width="140"/>
+      </a>
+      <br/><b>More badges<br/>on the way</b>
+    </td>
+  </tr>
+</table>
+
+</div>
+
+<br/>
 
 Verified Credly badges for completed courses are stored in [`assets/badges/`](assets/badges/) and showcased on my [GitHub profile README](https://github.com/MohtashimUsmani/MohtashimUsmani).
 
