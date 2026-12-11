@@ -117,7 +117,7 @@ IBM-Data-Science-Professional-Certificate/
       <a href="https://www.credly.com/badges/cf131059-c8b3-43f3-a8c5-1b1d90f562bb/public_url">
         <img src="assets/badges/10-applied-data-science-capstone.1.png" width="140"/>
       </a>
-      <br/><b>Applied Data Science<br/>Capstone</b>
+      <br/><b>Applied Data Science Capstone<br/>
     </td>
     <td align="center" width="180">
       <a href="https://www.credly.com/badges/3e78994a-5996-4722-ba5b-00df4c3647f5/public_url">
