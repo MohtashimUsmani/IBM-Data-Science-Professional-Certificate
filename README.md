@@ -1,36 +1,41 @@
-<div align="center">
 
-# 📊 IBM Data Science Professional Certificate
 
-### Final Labs & Projects — Mohtashim Usmani
+📊 IBM Data Science Professional Certificate
 
-_A structured, project-by-project record of the IBM Data Science Professional Certificate (Coursera), covering Python, SQL, data analysis, visualization, machine learning, and generative AI._
+Final Labs & Projects — Mohtashim Usmani
 
-[[https://img.shields.io/badge/IBM-Data%20Science-052FAD?style=for-the-badge&logo=ibm&logoColor=white]](https://www.coursera.org/professional-certificates/ibm-data-science)
-[[https://img.shields.io/badge/Coursera-Verify%20Certificate-0056D2?style=for-the-badge&logo=coursera&logoColor=white]](https://coursera.org/verify/professional-cert/AAB9TEH9MDLB)
-[[https://img.shields.io/badge/Credly-Badges-FF6B00?style=for-the-badge&logo=credly&logoColor=white]](https://www.credly.com/users/mohtashimusmani)
-[[https://img.shields.io/badge/Status-Completed%20(12%2F12]-brightgreen?style=for-the-badge)](https://coursera.org/verify/professional-cert/AAB9TEH9MDLB)
-[[https://img.shields.io/badge/License-MIT-green?style=for-the-badge]](LICENSE)
+A structured, project-by-project record of the IBM Data Science Professional Certificate (Coursera), covering Python, SQL, data analysis, visualization, machine learning, and generative AI.
 
-</div>
 
----
+Verify Certificate
 
-## 📌 About this Repository
+Status
+License
 
-This repository showcases the **final labs and graded final projects** I've completed as part of the **IBM Data Science Professional Certificate**. Each hands-on course lives in its own numbered folder with a README, the final project notebook(s), and supporting assets.
 
-> This repo intentionally does **not** include IBM's course readings, guided lab templates, or intermediate practice exercises—only the original work I produced to complete each course, so the content here reflects my own output rather than the paid course material itself.
 
-> Only courses that include a hands-on final project or lab are represented with a project folder here. Courses `01`–`03` (conceptual/theory-based) and `12` (interview preparation) were assessed without a coding final project, so they don't have project folders, though their completion is tracked below.
 
-> ✅ **Status:** Completed — All 12 of 12 courses finished! ([Verify Certificate](https://coursera.org/verify/professional-cert/AAB9TEH9MDLB))
 
----
+📌 About this Repository
 
-## 🗂 Repository Structure
+This repository showcases the final labs and graded final projects I've completed as part of the IBM Data Science Professional Certificate. Each hands-on course lives in its own numbered folder with a README, the final project notebook(s), and supporting assets.
 
-```text
+
+
+This repo intentionally does not include IBM's course readings, guided lab templates, or intermediate practice exercises—only the original work I produced to complete each course, so the content here reflects my own output rather than the paid course material itself.
+
+
+
+Only courses that include a hands-on final project or lab are represented with a project folder here. Courses 01–03 (conceptual/theory-based) and 12 (interview preparation) were assessed without a coding final project, so they don't have project folders, though their completion is tracked below.
+
+
+
+✅ Status: Completed — All 12 of 12 courses finished! (Verify Certificate)
+
+
+
+🗂 Repository Structure
+
 IBM-Data-Science-Professional-Certificate/
 │
 ├── 04_Python-for-Data-Science-AI-and-Development/           ✅ Completed
@@ -48,3 +53,226 @@ IBM-Data-Science-Professional-Certificate/
 ├── .gitignore
 ├── LICENSE
 └── README.md
+
+
+
+✅ Progress
+
+
+
+
+
+
+
+#
+
+
+
+Course
+
+
+
+Status
+
+
+
+
+
+01
+
+
+
+What is Data Science
+
+
+
+✅ Completed
+
+
+
+
+
+02
+
+
+
+Tools for Data Science
+
+
+
+✅ Completed
+
+
+
+
+
+03
+
+
+
+Data Science Methodology
+
+
+
+✅ Completed
+
+
+
+
+
+04
+
+
+
+Python for Data Science, AI & Development
+
+
+
+✅ Completed — GDP Data Extraction and Processing
+
+
+
+
+
+05
+
+
+
+Python Project for Data Science
+
+
+
+✅ Completed — Stock  Revenue Dashboard
+
+
+
+
+
+06
+
+
+
+Databases and SQL for Data Science with Python
+
+
+
+✅ Completed — Chicago Public Schools SQL Analysis
+
+
+
+
+
+07
+
+
+
+Data Analysis with Python
+
+
+
+✅ Completed — House Sales in King County, USA
+
+
+
+
+
+08
+
+
+
+Data Visualization with Python
+
+
+
+✅ Completed — Automobile Sales Visualizations  Plotly Dash Dashboard
+
+
+
+
+
+09
+
+
+
+Machine Learning with Python
+
+
+
+✅ Completed — Australian Weather Rainfall Prediction Classifier
+
+
+
+
+
+10
+
+
+
+Applied Data Science Capstone
+
+
+
+✅ Completed — SpaceX Falcon 9 Landing Prediction · Capstone Report (PDF)
+
+
+
+
+
+11
+
+
+
+Generative AI: Elevate Your Data Science Career
+
+
+
+✅ Completed — Used Car Price Prediction Using Generative AI
+
+
+
+
+
+12
+
+
+
+Data Scientist Career Guide & Interview Preparation
+
+
+
+✅ Completed
+
+
+
+🏅 Badges & Certificates
+
+
+
+
+
+Coursera Professional Certificate: Verify Certificate (AAB9TEH9MDLB)
+
+
+
+Credly Profile: View All Earned Badges (@mohtashimusmani)
+
+
+
+Local Archive: Badge images and final certificate PDFs are stored in assets/badges/ and assets/certificates/, and showcased on my GitHub profile README.
+
+
+
+🛠 Tech & Tools Used
+
+
+
+📄 License
+
+This repository is licensed under the MIT License — coursework and notes are shared for portfolio and learning purposes.
+
+
+
+
+
+Connect with me: GitHub · LinkedIn · Credly
+
