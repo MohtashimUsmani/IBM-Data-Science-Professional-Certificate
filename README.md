@@ -21,8 +21,7 @@ This repository showcases the **final labs and graded projects** I completed to 
 
 > **Course Coverage:** Courses `01`–`03` (conceptual foundations) and `12` (interview preparation) did not require a coding final project, so they do not have project folders. All 12 courses are tracked in the progress table below.
 
-> ✅ **Program Status:** Completed — All 12 of 12 courses finished! ([Verify Certificate AAB9TEH9MDLB](https://www.google.com/search?q=https://coursera.org/verify/professional-cert/AAB9TEH9MDLB))
-
+> ✅ **Program Status:** Completed — All 12 of 12 courses finished! ([Verify Certificate](https://coursera.org/verify/professional-cert/AAB9TEH9MDLB))
 ---
 
 ## 🗂 Repository Structure
