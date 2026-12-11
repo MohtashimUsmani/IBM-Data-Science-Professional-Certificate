@@ -47,11 +47,6 @@ IBM-Data-Science-Professional-Certificate/
 ├── .gitignore
 ├── LICENSE
 └── README.md
-```
-
-> A folder is added here only once a course is **completed** and has an original final project or lab to show. Quiz-only, conceptual courses won't get a folder — their completion is tracked below, but there's no project content to display for them.
-
----
 
 ## 🏅 Badges Earned
 
