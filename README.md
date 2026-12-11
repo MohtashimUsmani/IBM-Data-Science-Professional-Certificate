@@ -8,7 +8,6 @@ _A structured, project-by-project record of the IBM Data Science Professional Ce
 
 [![IBM](https://img.shields.io/badge/IBM-Data%20Science-052FAD?style=for-the-badge&logo=ibm&logoColor=white)](https://www.coursera.org/professional-certificates/ibm-data-science)
 [![License](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)](LICENSE)
-[![IBM](https://www.credly.com/badges/fde39414-6c3e-46db-a862-4a2fb9aafd14/public_url)](https://coursera.org/share/ef5d6114c09352bbc3b8db371c942597)
 
 </div>
 
