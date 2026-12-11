@@ -160,8 +160,13 @@ This repository is licensed under the [MIT License](LICENSE) — coursework and 
 
 ---
 
+## 🌍 Connect With Me
+
 <div align="center">
 
-**Connect with me:** [GitHub](https://github.com/MohtashimUsmani) · [LinkedIn](https://www.linkedin.com/in/mohtashim-usmani/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mohtashim-usmani/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://www.mohtashimusmani.me)
+[![Credly](https://img.shields.io/badge/Credly-FF6900?style=for-the-badge&logo=credly&logoColor=white)](https://www.credly.com/users/mohtashim-usmani/edit/badges/credly)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mohtashimusmani09@gmail.com)
 
 </div>
