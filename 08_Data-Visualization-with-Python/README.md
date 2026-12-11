@@ -235,6 +235,8 @@ BS FinTech Student | Data Science & Machine Learning Learner
 
 GitHub: [@MohtashimUsmani](https://github.com/MohtashimUsmani)
 
+LinkedIn: [Mohtashim Usmani](https://www.linkedin.com/in/mohtashim-usmani/)
+
 ---
 
 > This project is part of my ongoing journey through the IBM Data Science Professional Certificate. More projects will be added to this repository as I progress through the certificate.
