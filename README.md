@@ -129,7 +129,7 @@ IBM-Data-Science-Professional-Certificate/
       <a href="https://www.credly.com/badges/e5a12445-1975-4989-a84e-aec9f9a441aa/public_url">
         <img src="assets/badges/12-data-scientist-career-guide-and-interview-preparati.png" width="140"/>
       </a>
-      <br/><b>Data Science Career<br/>Guide & Interview Preparation</b>
+      <br/><b>Data Science Career Guide & Interview Preparation<br/>
     </td>
   </tr>
 </table>
