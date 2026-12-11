@@ -15,14 +15,13 @@ _A structured, project-by-project record of the IBM Data Science Professional Ce
 
 ## 📌 About this Repository
 
-This repository showcases the **final labs and graded final projects** I've completed as part of the **IBM Data Science Professional Certificate**. Each course lives in its own numbered folder with a README, the final project notebook(s), and supporting assets.
+This repository showcases the **final labs and graded projects** I completed to earn the **IBM Data Science Professional Certificate**. Each hands-on course lives in its own numbered folder with dedicated documentation, Jupyter notebooks, scripts, and supporting assets.
 
-> This repo intentionally does **not** include IBM's course readings, guided lab templates, or intermediate practice exercises only the original work I produced to complete each course, so the content here reflects my own output rather than the paid course material itself.
+> **Repository Scope:** This repo intentionally excludes IBM's course readings, guided lab templates, and practice exercises—containing only the original work I produced for graded deliverables.
 
-> Only courses that include a hands-on final project or lab are represented with a folder here. Courses not listed are conceptual/theory-based and were assessed through a final quiz rather than a project, so there's no original project work to showcase for them.
+> **Course Coverage:** Courses `01`–`03` (conceptual foundations) and `12` (interview preparation) did not require a coding final project, so they do not have project folders. All 12 courses are tracked in the progress table below.
 
-> 🚧 **Status:** In progress — 6 of 12 courses completed. This repo is updated as new courses are finished.
-
+> ✅ **Program Status:** Completed — All 12 of 12 courses finished! ([Verify Certificate](https://coursera.org/verify/professional-cert/AAB9TEH9MDLB))
 ---
 
 ## 🗂 Repository Structure
@@ -30,37 +29,25 @@ This repository showcases the **final labs and graded final projects** I've comp
 ```text
 IBM-Data-Science-Professional-Certificate/
 │
-├── 04_Python-for-Data-Science-AI-and-Development/  ✅ Completed
-├── 05_Python-Project-for-Data-Science/          ✅ Completed
-├── 06_Databases-and-SQL-for-Data-Science-with-Python/  ✅ Completed
+├── 04_Python-for-Data-Science-AI-and-Development/           ✅ Completed
+├── 05_Python-Project-for-Data-Science/                      ✅ Completed
+├── 06_Databases-and-SQL-for-Data-Science-with-Python/       ✅ Completed
+├── 07_Data-Analysis-with-Python/                            ✅ Completed
+├── 08_Data-Visualization-with-Python/                       ✅ Completed
+├── 09_Machine-Learning-with-Python/                         ✅ Completed
+├── 10_Applied-Data-Science-Capstone/                        ✅ Completed
+├── 11_Generative-AI-Elevate-Your-Data-Science-Career/       ✅ Completed
 │
-└── assets/
-    ├── badges/         → Credly badge images
-    └── certificates/   → final certificate PDFs
+├── assets/
+│   ├── badges/         → Credly badge images
+│   └── certificates/   → Final certificate PDFs
+├── .gitignore
+├── LICENSE
+└── README.md
 ```
 
 > A folder is added here only once a course is **completed** and has an original final project or lab to show. Quiz-only, conceptual courses won't get a folder — their completion is tracked below, but there's no project content to display for them.
 
----
-
-## ✅ Progress
-
-| # | Course | Status |
-|---|--------|--------|
-| 01 | What is Data Science | ✅ Completed |
-| 02 | Tools for Data Science | ✅ Completed |
-| 03 | Data Science Methodology | ✅ Completed |
-| 04 | Python for Data Science, AI & Development | ✅ Completed — [GDP Data extraction and processing](04_Python-for-Data-Science-AI-and-Development/) |
-| 05 | Python Project for Data Science | ✅ Completed — [Stock & Revenue Dashboard](05_Python-Project-for-Data-Science/) |
-| 06 | Databases and SQL for Data Science with Python | ✅ Completed — [Chicago Public Schools SQL Analysis](06_Databases-and-SQL-for-Data-Science-with-Python/) |
-| 07 | Data Analysis with Python | ✅ Completed — [House_Sales_in_King_Count_USA](07_Data-Analysis-with-Python/) |
-| 08 | Data Visualization with Python | 🔲 Not started |
-| 09 | Machine Learning with Python | 🔲 Not started |
-| 10 | Applied Data Science Capstone | 🔲 Not started |
-| 11 | Generative AI: Elevate Your Data Science Career | 🔲 Not started |
-| 12 | Data Scientist Career Guide & Interview Preparation | 🔲 Not started |
-
----
 
 ## 🏅 Badges Earned
 
