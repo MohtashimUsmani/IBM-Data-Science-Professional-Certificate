@@ -49,25 +49,6 @@ IBM-Data-Science-Professional-Certificate/
 
 > A folder is added here only once a course is **completed** and has an original final project or lab to show. Quiz-only, conceptual courses won't get a folder — their completion is tracked below, but there's no project content to display for them.
 
----
-
-## ✅ Curriculum & Progress (12 / 12)
-
-| # | Course | Project / Focus | Status |
-|---|--------|-----------------|--------|
-| 01 | What is Data Science | Foundations & Data Science Roles | ✅ Completed |
-| 02 | Tools for Data Science | Jupyter, Git/GitHub & Open-Source Ecosystem | ✅ Completed |
-| 03 | Data Science Methodology | CRISP-DM & Problem-to-Deployment Workflow | ✅ Completed |
-| 04 | Python for Data Science, AI & Development | [GDP Data Extraction and Processing](https://www.google.com/search?q=04_Python-for-Data-Science-AI-and-Development/) | ✅ Completed |
-| 05 | Python Project for Data Science | [Stock \& Revenue Dashboard](https://www.google.com/search?q=05_Python-Project-for-Data-Science/) | ✅ Completed |
-| 06 | Databases and SQL for Data Science with Python | [Chicago Public Schools SQL Analysis](https://www.google.com/search?q=06_Databases-and-SQL-for-Data-Science-with-Python/) | ✅ Completed |
-| 07 | Data Analysis with Python | [House Sales in King County, USA](https://www.google.com/search?q=07_Data-Analysis-with-Python/) | ✅ Completed |
-| 08 | Data Visualization with Python | [Automobile Sales Visualizations \& Plotly Dash Dashboard](https://www.google.com/search?q=08_Data-Visualization-with-Python/) | ✅ Completed |
-| 09 | Machine Learning with Python | [Australian Weather Rainfall Prediction Classifier](https://www.google.com/search?q=09_Machine-Learning-with-Python/) | ✅ Completed |
-| 10 | Applied Data Science Capstone | [SpaceX Falcon 9 Landing Prediction](https://www.google.com/search?q=10_Applied-Data-Science-Capstone/) · [Capstone Report (PDF)](https://github.com/MohtashimUsmani/IBM-Data-Science-Professional-Certificate/blob/main/10_Applied-Data-Science-Capstone/reports/Data%20Science%20Capstone%20Project%20Report.pdf) | ✅ Completed |
-| 11 | Generative AI: Elevate Your Data Science Career | [Used Car Price Prediction Using Generative AI](https://www.google.com/search?q=11_Generative-AI-Elevate-Your-Data-Science-Career/) | ✅ Completed |
-| 12 | Data Scientist Career Guide & Interview Preparation | Portfolio Building & Technical Interview Prep | ✅ Completed |
----
 
 ## 🏅 Badges Earned
 
