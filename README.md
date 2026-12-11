@@ -47,6 +47,7 @@ IBM-Data-Science-Professional-Certificate/
 ├── .gitignore
 ├── LICENSE
 └── README.md
+```
 
 ## 🏅 Badges Earned
 
